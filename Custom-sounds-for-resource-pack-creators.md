@@ -36,3 +36,6 @@ This would make all records play stal when clicked:
   }
 }
 ```
+
+## Sound JSON schema
+To verify the JSON file (and have autofill if your editor supports it), you may use the provided [`sound-schema.json`](https://github.com/stashymane/extra-sounds/blob/2.x-mc1.17/schemas/sound-schema.json) with your code editor.
