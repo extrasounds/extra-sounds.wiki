@@ -26,4 +26,5 @@ To actually have your generator register, you have to add an `extrasounds` entry
 ]
 ```
 
-Of course if you extend the `SoundGenerator` class instead of creating a field you shouldn't include the `::fieldName` part.
+Of course if you extend the `SoundGenerator` class instead of creating a field you shouldn't include the `::fieldName` part.  
+NOTE: IntelliJ will warn that it cannot resolve the field name if you have the Minecraft development extension, you may safely ignore this.
