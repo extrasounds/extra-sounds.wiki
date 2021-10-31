@@ -15,7 +15,7 @@ There are two ways to create a generator - you can either create an entire class
 public static SoundGenerator fieldName = SoundGenerator.of(namespace, id -> { /* convert */});
 ```
 
-Sound generators essentially receive an item instance, which you have to convert to a `SoundEntry`. Creating it manually is pretty verbose, so for more simple sounds (single events or sounds that already have categories) [there are some helper functions in the `Sounds` class provided by ES](https://github.com/stashymane/extra-sounds/blob/2.x-mc1.17/src/main/java/dev/stashy/extrasounds/sounds/Sounds.java). You may also use the [registered categories](https://github.com/stashymane/extra-sounds/blob/2.x-mc1.17/src/main/java/dev/stashy/extrasounds/sounds/Categories.java) so you don't have to manually create identifiers for categories that are provided by default.
+Sound generators essentially receive an item identifier, which you have to convert to a `SoundEntry`. Creating it manually is pretty verbose, so for more simple sounds (single events or sounds that already have categories) [there are some helper functions in the `Sounds` class provided by ES](https://github.com/stashymane/extra-sounds/blob/2.x-mc1.17/src/main/java/dev/stashy/extrasounds/sounds/Sounds.java). You may also use the [registered categories](https://github.com/stashymane/extra-sounds/blob/2.x-mc1.17/src/main/java/dev/stashy/extrasounds/sounds/Categories.java) so you don't have to manually create identifiers for categories that are provided by default.
 
 ## Registering your generator
 To actually have your generator register, you have to add an `extrasounds` entrypoint in your `fabric.mod.json`, be it a class or a field. That will automatically be picked up and registered by the mod.
