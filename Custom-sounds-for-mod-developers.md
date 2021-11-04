@@ -8,6 +8,22 @@ Starting from 2.0.0, apart from the usual `sounds.json`, you are also able to au
 ExtraSounds autogenerates the JSON file every single time resources are reloaded, and you need to make sure your autogenerator can be run at any point after item or block registration.  
 In addition to that, the autogenerator will only receive item identifiers that are of the same namespace, and only one generator can be registered for any given namespace. If you override the `minecraft` namespace, the default generator will not run anymore.
 
+## Adding ExtraSounds to your project
+The build artifact is hosted on [my personal Maven server](https://repo.stashy.dev). Add the following to your repositories block:
+```groovy
+maven {
+    name = "stashymane's repo"
+    url = "https://repo.stashy.dev"
+}
+```
+
+And the following to your dependencies:
+```groovy
+modImplementation "dev.stashy:extrasounds:${project.extrasounds_version}"
+```
+
+If you are going to use the project variable for the version, make sure to include it in your gradle.properties. Otherwise, you may include the version explicitly.
+
 ## Creating a generator
 There are two ways to create a generator - you can either create an entire class that extends `SoundGenerator`, or just create a static field of it. For fields, the `SoundGenerator` class has a helper function `SoundGenerator.of()`, which builds a generator for you. This is the recommended way to do so, especially if the class will be modified in the future, as backwards compatibility will be retained, at least to a certain extent.
 
