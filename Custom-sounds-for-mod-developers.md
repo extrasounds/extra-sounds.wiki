@@ -19,7 +19,7 @@ maven {
 
 And the following to your dependencies:
 ```groovy
-modImplementation "dev.stashy:extrasounds:${project.extrasounds_version}"
+modImplementation "dev.stashy:extra-sounds:${project.extrasounds_version}"
 ```
 
 If you are going to use the project variable for the version, make sure to include it in your gradle.properties. Otherwise, you may include the version explicitly.
