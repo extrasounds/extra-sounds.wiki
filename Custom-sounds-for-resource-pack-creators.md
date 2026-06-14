@@ -93,7 +93,7 @@ and also two names will be generated together - `item.place.[namespace].[itemId]
 
 ### Practical example
 
-Some examples can be found in the included [sounds.json](https://github.com/lonefelidae16/extra-sounds/blob/dev/src/main/resources/assets/extrasounds/sounds.json)
+Some examples can be found in the included [sounds.json](https://github.com/extrasounds/extra-sounds/blob/main/src/main/resources/assets/extrasounds/sounds.json)
 that has entries for items that cannot be automatically generated.
 
 This would replace the stick’s click sound to a villager dying:
@@ -123,7 +123,7 @@ The JSON is compacted, so you might also want to automatically reformat it to be
 
 For the sake of organization, ExtraSounds adds sound categories for item clicks -
 that is, items that share the same sound just point to the same category.
-All of the categories you can find [here](https://github.com/lonefelidae16/extra-sounds/blob/dev/src/main/resources/assets/extrasounds/sounds.json) starting with `item.category.*`.
+All of the categories you can find [here](https://github.com/extrasounds/extra-sounds/blob/main/src/main/resources/assets/extrasounds/sounds.json) starting with `item.category.*`.
 
 This would make all records play stal when clicked:
 
