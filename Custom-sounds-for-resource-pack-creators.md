@@ -152,8 +152,6 @@ If for some reason you wish to mute a specific sound, the following methods can 
 
 This would make all scroll sounds silence for Hotbar, Inventory and Chat log screen:
 
-* 1.20.4-build.2 or later
-
 `sounds.json`
 
 ```json
@@ -163,25 +161,6 @@ This would make all scroll sounds silence for Hotbar, Inventory and Chat log scr
       {
         "name": "extrasounds:muted",
         "type": "event"
-      }
-    ],
-    "replace": true
-  }
-}
-```
-
-* 1.20.4-build.1 or lower
-
-`sounds.json`
-
-```json
-{
-  "generic.scroll": {
-    "sounds": [
-      {
-        "name": "extrasounds:missing",
-        "type": "event",
-        "volume": 0.000001
       }
     ],
     "replace": true
